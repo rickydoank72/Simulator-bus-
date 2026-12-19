@@ -1,1 +1,2 @@
-# Simulator-bus-
+# Jetbus Reborn
+Prototype Babylon.js browser game. Serve this directory over HTTP or enable GitHub Pages. Internet required for Babylon.js CDN. WASD or joystick, drag to look, E or AKSI to interact. Wash, sand and paint panels; use wrench on wheels and engine. Ladder tool changes camera height. Finish all parts to unlock basic test drive. Procedural bus is an approximation, not an accurate JB5 model. No browser/device testing performed; no audio, persistence or advanced vehicle physics yet.
